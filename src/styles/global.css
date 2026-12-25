@@ -1,0 +1,83 @@
+/* Colors aur fonts yahan se badlo */
+:root {
+  --ink: #14171b;
+  --orange: #c96f1c;
+  --muted: #73777d;
+  --line: #e4e6e9;
+  --bg: #fbfcfd;
+  --body-font: 'Inter Variable', sans-serif;
+  --brand-font: 'Michroma', sans-serif;
+}
+
+/* Desktop par poora design screen ke saath scale hota hai (1472px design, 1rem = 16px) */
+html { font-size: calc(min(100vw, 1472px) / 92); scroll-behavior: smooth; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body-font); line-height: 1.4; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+h1, h2, h3 { font-weight: 400; }
+img { display: block; }
+.page { width: 92rem; max-width: 100%; margin: auto; overflow-x: clip; }
+
+.line { display: block; }
+.icon { width: 1.3em; height: 1.3em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.brand-font, .logo strong { font-family: var(--brand-font); font-weight: 400; -webkit-text-stroke: 0.045em currentColor; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.28em; color: #777b81; }
+.muted { color: var(--muted); }
+.caps { letter-spacing: 0.2em; line-height: 1.5; }
+.rule { display: block; width: 2.4rem; height: 3px; background: var(--orange); }
+.text-link { display: flex; align-items: center; gap: 0.8rem; font-size: 0.86rem; font-weight: 500; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 1.2rem; height: 2.75rem; padding: 0 1.8rem; border-radius: 99px; font-size: 0.84rem; font-weight: 500; white-space: nowrap; transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
+.btn--dark { background: #1b1e23; color: #fff; }
+.btn--dark:hover { background: var(--orange); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(201, 111, 28, 0.28); }
+.btn--light { background: #fff; border: 1px solid #d9dce0; gap: 0.8rem; }
+.btn--light:hover { border-color: var(--ink); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(20, 23, 27, 0.08); }
+
+/* Keyframe animations */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes heroImageZoom {
+  from { opacity: 0; transform: scale(1.06); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes drawArc {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes pulseTip {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+/* Scroll reveal sections */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1); }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+.logo { display: inline-block; width: 9.3rem; line-height: 1; }
+.logo strong { display: block; font-size: 1.95rem; }
+.logo small { display: flex; justify-content: space-between; margin-top: 0.35rem; font: 700 0.46rem var(--brand-font); }
+
+dialog { margin: auto; border: 0; border-radius: 1rem; padding: 2rem 3rem; text-align: center; }
+dialog::backdrop { background: #0b0d1088; }
+dialog button { margin-top: 1.2rem; padding: 0.6rem 1.8rem; border-radius: 99px; background: #1b1e23; color: #fff; }
+
+/* Tablet aur mobile */
+@media (max-width: 999px) {
+  html { font-size: 16px; }
+  .page { width: 100%; max-width: 640px; }
+}

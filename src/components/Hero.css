@@ -1,0 +1,40 @@
+.hero { position: relative; height: 39rem; background: #f6f8fa; overflow: hidden; }
+.hero__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: heroImageZoom 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+.hero__content { position: relative; z-index: 1; padding: 8.6rem 0 0 6rem; width: 46rem; }
+.hero__content > * { animation: fadeSlideUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.hero__content > *:nth-child(1) { animation-delay: 0.1s; }
+.hero__content > *:nth-child(2) { animation-delay: 0.2s; }
+.hero__content > *:nth-child(3) { animation-delay: 0.3s; }
+.hero__content > *:nth-child(4) { animation-delay: 0.4s; }
+.hero__content > *:nth-child(5) { animation-delay: 0.5s; }
+.hero__content > *:nth-child(6) { animation-delay: 0.6s; }
+.hero__content > *:nth-child(7) { animation-delay: 0.7s; }
+
+.hero h1 { font-size: 4.9rem; line-height: 1.1; margin: 1rem 0 0.4rem; white-space: nowrap; }
+.hero h1 em { font-style: normal; color: var(--orange); }
+.hero__tagline { font-size: 1.12rem; letter-spacing: 0.42em; }
+.hero__text { margin-top: 1.2rem; font-size: 1.2rem; line-height: 1.32; }
+.hero__buttons { display: flex; gap: 1.5rem; margin-top: 1.6rem; }
+.hero .rule { margin-top: 2.5rem; }
+.hero__motto { margin-top: 1.5rem; font-size: 0.82rem; letter-spacing: 0.22em; line-height: 1.75; color: #777b81; }
+
+.motion { position: absolute; z-index: 1; left: 73.7rem; top: 19rem; animation: fadeSlideUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both; }
+.motion svg { position: absolute; width: 6.9rem; height: 13rem; fill: none; stroke: #c9ccd0; }
+.motion svg path:first-child { stroke-dasharray: 280; stroke-dashoffset: 280; animation: drawArc 1.4s ease-out 0.7s forwards; }
+.motion .motion__tip { stroke: var(--orange); stroke-width: 1.5; animation: pulseTip 2.2s ease-in-out infinite; }
+.motion > div { position: absolute; top: 2.8rem; left: 4.4rem; width: 12rem; }
+.motion strong { color: var(--orange); font-size: 1.12rem; letter-spacing: 0.04em; line-height: 1.28; display: block; margin-bottom: 0.4rem; }
+.motion p { font-size: 1.05rem; line-height: 1.32; }
+
+@media (max-width: 999px) {
+  .hero { min-height: 38rem; height: auto; display: flex; flex-direction: column; padding-bottom: 3rem; }
+  .hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(246, 248, 250, 0.88) 0%, rgba(246, 248, 250, 0.72) 55%, rgba(246, 248, 250, 0.32) 100%); pointer-events: none; }
+  .hero__content { width: 100%; padding: 6rem 1.4rem 0; }
+  .hero h1 { font-size: clamp(2.2rem, 11vw, 4rem); }
+  .hero__tagline { font-size: 0.85rem; letter-spacing: 0.16em; }
+  .hero__buttons { flex-wrap: wrap; gap: 0.8rem; }
+  .hero__text .line { display: inline; }
+  .hero__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% center; z-index: 0; }
+  .motion { display: none; }
+}

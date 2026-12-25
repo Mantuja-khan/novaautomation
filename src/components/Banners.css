@@ -1,0 +1,34 @@
+.intel, .cta { position: relative; margin: 0 4.1rem 1.4rem; border-radius: 0.75rem; overflow: hidden; }
+.intel { height: 15.3rem; background: linear-gradient(90deg, #191c20, #202327 46%, #eef0f3 60%); }
+.intel img { position: absolute; right: 0; top: 0; width: 66%; height: 100%; object-fit: cover; -webkit-mask: linear-gradient(90deg, transparent, #000 30%); mask: linear-gradient(90deg, transparent, #000 30%); transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.intel:hover img { transform: scale(1.03); }
+.intel__text { position: relative; z-index: 1; padding: 2.1rem 0 0 2.3rem; color: #fff; }
+.intel h2 { font-size: 1.25rem; font-weight: 500; }
+.intel__text p { margin-top: 0.4rem; font-size: 0.97rem; color: #d5d7da; line-height: 1.45; }
+.intel__more { display: flex; align-items: center; gap: 0.8rem; margin-top: 1.4rem; color: #fff; font-size: 0.87rem; font-weight: 600; transition: color 0.25s ease, gap 0.25s ease; }
+.intel__more:hover { color: var(--orange); gap: 1.1rem; }
+.intel__more i { width: 2.4rem; height: 2px; margin-right: 0.5rem; background: var(--orange); }
+.intel__quote { position: absolute; z-index: 1; left: 68rem; top: 3.8rem; }
+.intel__quote p { font-size: 1.18rem; color: #777b81; margin-bottom: 1.1rem; }
+
+.cta { height: 9rem; }
+.cta > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cta__text { position: absolute; left: 2.7rem; top: 1.8rem; }
+.cta h2 { font-size: 1.19rem; font-weight: 500; }
+.cta p { margin-top: 0.6rem; font-size: 0.94rem; }
+.cta__actions { position: absolute; right: 3.5rem; top: 1.9rem; display: flex; flex-direction: column; align-items: center; gap: 1.1rem; }
+
+@media (max-width: 999px) {
+  .intel, .cta { height: auto; margin: 0 0.9rem 1rem; }
+  .intel { display: flex; flex-direction: column; background: #1c1f24; }
+  .intel__text { padding: 1.8rem 1.4rem; }
+  .intel__text .line { display: inline; }
+  .intel__text h2 .line, .caps .line { display: block; }
+  .intel__quote { position: static; order: 2; padding: 0 1.4rem 1.8rem; }
+  .intel__quote p { color: #aeb2b8; }
+  .intel img { position: static; order: 3; width: 100%; height: 12rem; -webkit-mask: none; mask: none; object-position: 30% center; }
+  .cta { display: flex; flex-direction: column; background: #eef0f3; }
+  .cta__text, .cta__actions { position: static; padding: 1.8rem 1.4rem 0; }
+  .cta__actions { align-items: flex-start; }
+  .cta > img { position: static; order: 3; height: 11rem; margin-top: 1.4rem; }
+}

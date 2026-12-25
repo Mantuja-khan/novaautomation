@@ -1,0 +1,37 @@
+import heroImage from '../assets/hero.jpg'
+import { company, hero } from '../data/content.js'
+import Button from './Button.jsx'
+import Lines from './Lines.jsx'
+import './Hero.css'
+
+export default function Hero({ onAction }) {
+  return (
+    <section className="hero" id="top">
+      <img className="hero__image" src={heroImage} alt={`${company.product} ${company.model} robotic arm`} />
+
+      <div className="hero__content">
+        <p className="eyebrow">{hero.eyebrow}</p>
+        <h1 className="brand-font">{company.product} <em>{company.model}</em></h1>
+        <p className="hero__tagline">{hero.tagline}</p>
+        <p className="hero__text"><Lines items={hero.description} /></p>
+        <div className="hero__buttons">
+          <Button onClick={() => onAction('Request a Demo')}>Request a Demo</Button>
+          <Button variant="light" onClick={() => onAction('Watch Video')}>Watch Video</Button>
+        </div>
+        <i className="rule" />
+        <p className="hero__motto"><Lines items={hero.motto} /></p>
+      </div>
+
+      <div className="motion">
+        <svg viewBox="0 0 110 210" aria-hidden="true">
+          <path d="M98 11C45 15 10 58 10 110s35 91 88 95" />
+          <path className="motion__tip" d="M92 6l7 5-7 6M5 107l5 8 6-8M92 199l7 6-7 5" />
+        </svg>
+        <div>
+          <strong><Lines items={hero.motionTitle} /></strong>
+          <p><Lines items={hero.motionText} /></p>
+        </div>
+      </div>
+    </section>
+  )
+}
