@@ -1,11 +1,10 @@
 .navbar {
   position: relative;
-  z-index: 50;
+  z-index: 1000;
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 1.25rem 5.6rem 1.25rem 6rem;
-  animation: fadeSlideDown 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .navbar--overlay {
@@ -125,8 +124,8 @@
     display: block;
     position: fixed;
     inset: 0;
-    background: rgba(15, 18, 22, 0.5);
-    z-index: 90;
+    background: rgba(15, 18, 22, 0.55);
+    z-index: 9998;
     animation: fadeBackdrop 0.25s ease both;
   }
 
@@ -135,16 +134,17 @@
     top: 0;
     left: 0;
     bottom: 0;
-    width: 17.5rem;
+    width: 18rem;
     max-width: 82vw;
+    height: 100vh;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
     padding: 1.25rem 1.4rem 2rem;
-    background: #fff;
+    background: #ffffff;
     border-right: 1px solid var(--line);
-    box-shadow: 16px 0 40px rgba(20, 23, 27, 0.18);
-    z-index: 100;
+    box-shadow: 16px 0 40px rgba(20, 23, 27, 0.22);
+    z-index: 9999;
     transform: translateX(-100%);
     visibility: hidden;
     transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.3s ease;

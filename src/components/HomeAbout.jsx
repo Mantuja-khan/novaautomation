@@ -13,15 +13,6 @@ export default function HomeAbout({ onNavigate }) {
           <p className="muted home-about__para" key={paragraph}>{paragraph}</p>
         ))}
 
-        <div className="home-about__highlights">
-          {homeAbout.highlights.map((item) => (
-            <div className="home-about__stat" key={item.label}>
-              <strong>{item.value}</strong>
-              <span>{item.label}</span>
-            </div>
-          ))}
-        </div>
-
         <div className="home-about__action">
           <Button onClick={() => onNavigate('about')}>Read More About Us</Button>
         </div>

@@ -25,13 +25,16 @@
 
 .dealership__track {
   display: flex;
-  gap: 1.5rem;
   width: max-content;
-  animation: dealershipRTL 28s linear infinite;
+  will-change: transform;
+  animation: dealershipRTL 55s linear infinite;
 }
 
-.dealership__marquee:hover .dealership__track {
-  animation-play-state: paused;
+.dealership__group {
+  display: flex;
+  flex-shrink: 0;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .dealership__item {
@@ -83,8 +86,12 @@
   }
 
   .dealership__track {
+    animation-duration: 45s;
+  }
+
+  .dealership__group {
     gap: 1rem;
-    animation-duration: 22s;
+    padding-right: 1rem;
   }
 
   .dealership__item {

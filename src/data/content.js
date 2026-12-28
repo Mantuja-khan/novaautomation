@@ -74,11 +74,6 @@ export const homeAbout = {
     'Nova Automation specializes in high-precision 6-axis robotic arms, smart grippers, and custom factory automation systems designed for modern production lines.',
     'From concept and simulation to installation and 24/7 after-sales support, our engineering team helps manufacturers boost productivity, reduce downtime, and achieve consistent micron-level quality.',
   ],
-  highlights: [
-    { value: '10+ Years', label: 'Automation Expertise' },
-    { value: '250+', label: 'Systems Deployed' },
-    { value: '24/7', label: 'Technical Support' },
-  ],
 }
 
 export const homeProducts = [
