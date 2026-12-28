@@ -39,11 +39,38 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    const targets = document.querySelectorAll('.home-about, .home-products, .dealership, .features, .industries, .intel, .cta, .footer')
-    targets.forEach((el) => {
+    const leftSelectors = '.home-about__main, .about-split__content, .contact-info, .product-showcase__image, .home-products__head, .dealership__head'
+    const rightSelectors = '.about-slider, .contact-form, .product-showcase__info, .home-products__footer'
+    const alternatingSelectors = '.product-card, .dealership__item, .dealership-gallery__item, .feature, .footer > *'
+    const upSelectors = '.page-cta, .footer'
+
+    const leftEls = Array.from(document.querySelectorAll(leftSelectors))
+    const rightEls = Array.from(document.querySelectorAll(rightSelectors))
+    const altEls = Array.from(document.querySelectorAll(alternatingSelectors))
+    const upEls = Array.from(document.querySelectorAll(upSelectors))
+
+    leftEls.forEach((el) => {
+      el.classList.remove('is-visible')
+      el.classList.add('reveal-left')
+    })
+
+    rightEls.forEach((el) => {
+      el.classList.remove('is-visible')
+      el.classList.add('reveal-right')
+    })
+
+    altEls.forEach((el, idx) => {
+      el.classList.remove('is-visible', 'reveal-left', 'reveal-right')
+      el.classList.add(idx % 2 === 0 ? 'reveal-left' : 'reveal-right')
+      el.style.transitionDelay = `${(idx % 4) * 70}ms`
+    })
+
+    upEls.forEach((el) => {
       el.classList.remove('is-visible')
       el.classList.add('reveal')
     })
+
+    const allTargets = [...leftEls, ...rightEls, ...altEls, ...upEls]
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -54,10 +81,10 @@ export default function App() {
           }
         })
       },
-      { threshold: 0.1 }
+      { threshold: 0.06, rootMargin: '0px 0px -30px 0px' }
     )
 
-    targets.forEach((el) => observer.observe(el))
+    allTargets.forEach((el) => observer.observe(el))
     return () => observer.disconnect()
   }, [currentPage])
 
