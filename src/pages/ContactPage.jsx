@@ -84,7 +84,7 @@ export default function ContactPage() {
                 id="contact-phone"
                 type="tel"
                 required
-                placeholder="+91 98765 43210"
+                placeholder="+91 85709 58599"
                 value={form.phone}
                 onChange={(e) => setForm({ ...form, phone: e.target.value })}
               />

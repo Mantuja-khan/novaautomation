@@ -41,12 +41,12 @@ export const company = {
 const product = `${company.product} ${company.model}`
 
 export const contact = {
-  phone: '+919876543210',
-  displayPhone: '+91 98765 43210',
+  phone: '+918570958599',
+  displayPhone: '+91 85709 58599',
   email: 'hello@nova-automation.com',
   address: 'Industrial Automation Park, Sector 18, Gurugram, India',
   hours: 'Mon – Sat, 9:00 AM – 6:30 PM IST',
-  whatsappMessage: 'Hello Nova Automation, I would like to know more about NOVA X9.',
+  whatsappMessage: 'Hello Nova Automation, I would like to know more about your products.',
 }
 
 export const navLinks = [
