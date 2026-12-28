@@ -1,6 +1,6 @@
-import jointImage from '../assets/intel.jpg'
 import { homeAbout } from '../data/content.js'
 import Button from './Button.jsx'
+import AboutProductSlider from './AboutProductSlider.jsx'
 import './HomeAbout.css'
 
 export default function HomeAbout({ onNavigate }) {
@@ -27,9 +27,7 @@ export default function HomeAbout({ onNavigate }) {
         </div>
       </div>
 
-      <div className="home-about__media">
-        <img src={jointImage} alt="Nova Automation industrial robotics engineering" />
-      </div>
+      <AboutProductSlider />
     </section>
   )
 }

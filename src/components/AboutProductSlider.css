@@ -1,0 +1,74 @@
+.about-slider {
+  border: 1px solid var(--line);
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(20, 23, 27, 0.06);
+  overflow: hidden;
+}
+
+.about-slider__stage {
+  height: 24rem;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.about-slider__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: sliderFade 0.55s ease both;
+}
+
+.about-slider__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.25rem;
+  border-top: 1px solid var(--line);
+  background: #fbfcfd;
+}
+
+.about-slider__bar span {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.about-slider__dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.about-slider__dots button {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #d0d4da;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.about-slider__dots button.is-active {
+  background: var(--orange);
+  transform: scale(1.2);
+}
+
+@keyframes sliderFade {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 999px) {
+  .about-slider__stage {
+    height: 17rem;
+    padding: 1.4rem;
+  }
+}

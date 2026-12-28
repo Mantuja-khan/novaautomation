@@ -50,7 +50,6 @@ export const navLinks = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'products', label: 'Products' },
-  { id: 'solutions', label: 'Solutions' },
   { id: 'dealership', label: 'Dealership' },
   { id: 'contact', label: 'Contact us' },
 ]

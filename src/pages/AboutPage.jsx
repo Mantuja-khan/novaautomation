@@ -1,7 +1,7 @@
-import heroImage from '../assets/hero.jpg'
 import ctaImage from '../assets/cta.jpg'
 import { company } from '../data/content.js'
 import Button from '../components/Button.jsx'
+import AboutProductSlider from '../components/AboutProductSlider.jsx'
 import './Pages.css'
 
 export default function AboutPage({ onNavigate }) {
@@ -45,34 +45,10 @@ export default function AboutPage({ onNavigate }) {
             through installation, operator training, and 24/7 technical maintenance.
           </p>
 
-          <div className="about-split__points">
-            <div className="about-split__point">
-              <strong>±0.02 mm</strong>
-              <span>Repeatability Accuracy</span>
-            </div>
-            <div className="about-split__point">
-              <strong>6-Axis</strong>
-              <span>Full Spatial Freedom</span>
-            </div>
-            <div className="about-split__point">
-              <strong>10 kg</strong>
-              <span>Maximum Payload</span>
-            </div>
-            <div className="about-split__point">
-              <strong>24/7</strong>
-              <span>Industrial Reliability</span>
-            </div>
-          </div>
-
           <i className="rule" />
         </div>
 
-        <div className="about-split__media">
-          <img
-            src={heroImage}
-            alt={`${company.product} ${company.model} industrial robotic arm`}
-          />
-        </div>
+        <AboutProductSlider />
       </section>
     </div>
   )

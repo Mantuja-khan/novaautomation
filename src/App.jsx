@@ -9,11 +9,10 @@ import Modal from './components/Modal.jsx'
 import FloatingActions from './components/FloatingActions.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import ProductsPage from './pages/ProductsPage.jsx'
-import SolutionsPage from './pages/SolutionsPage.jsx'
 import DealershipPage from './pages/DealershipPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 
-const VALID_PAGES = new Set(['home', 'about', 'products', 'solutions', 'dealership', 'contact'])
+const VALID_PAGES = new Set(['home', 'about', 'products', 'dealership', 'contact'])
 
 function getInitialPage() {
   const hash = window.location.hash.replace('#', '').toLowerCase()
@@ -76,7 +75,6 @@ export default function App() {
 
         {currentPage === 'about' && <AboutPage onNavigate={navigate} />}
         {currentPage === 'products' && <ProductsPage onNavigate={navigate} />}
-        {currentPage === 'solutions' && <SolutionsPage onNavigate={navigate} />}
         {currentPage === 'dealership' && <DealershipPage />}
         {currentPage === 'contact' && <ContactPage />}
 

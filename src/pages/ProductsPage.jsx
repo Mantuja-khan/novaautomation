@@ -56,7 +56,7 @@ export default function ProductsPage({ onNavigate }) {
             Our flagship {company.product} {company.model} delivers 1,400 mm reach and up to 10 kg
             payload in a compact footprint, combining adaptive gripping with AI-assisted motion control.
           </p>
-          <Button onClick={() => onNavigate('solutions')}>View Industry Solutions</Button>
+          <Button onClick={() => onNavigate('contact')}>Contact Our Team</Button>
         </div>
       </section>
 

@@ -8,7 +8,7 @@ const linkToPage = (columnTitle, link) => {
   if (link === 'About Us') return 'about'
   if (link === 'Contact') return 'contact'
   if (columnTitle === 'PRODUCTS') return 'products'
-  if (columnTitle === 'SOLUTIONS') return 'solutions'
+  if (columnTitle === 'SOLUTIONS') return 'products'
   return 'home'
 }
 
