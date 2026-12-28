@@ -13,6 +13,9 @@ import servoMotorDriveImg from '../assets/products/servo-motor-drive.png'
 import encoderImg from '../assets/products/encoder.png'
 import tempControllerImg from '../assets/products/temperature-controller.png'
 import industrialRobotImg from '../assets/products/industrial-robot.png'
+import lvdtImg from '../assets/products/lvdt.png'
+import industrialCamerasImg from '../assets/products/industrial-cameras.png'
+import barcodeScannersImg from '../assets/products/barcode-scanners.png'
 
 import deltaLogo from '../assets/dealership/delta.png'
 import baumerLogo from '../assets/dealership/baumer.png'
@@ -77,15 +80,78 @@ export const homeAbout = {
 }
 
 export const homeProducts = [
-  { id: 'safety-light-curtain', name: 'Safety Light Curtain', image: safetyLightCurtainImg },
-  { id: 'hmi', name: 'HMI', image: hmiImg },
-  { id: 'plc', name: 'PLC', image: plcImg },
-  { id: 'pid', name: 'PID', image: pidImg },
-  { id: 'vfd', name: 'VFD', image: vfdImg },
-  { id: 'servo-motor-drive', name: 'Servo Motor & Drive', image: servoMotorDriveImg },
-  { id: 'encoder', name: 'Encoder', image: encoderImg },
-  { id: 'channel-mount-temp-controller', name: 'Channel Mount Temperature Controller', image: tempControllerImg },
-  { id: 'industrial-robot', name: 'Industrial Robot', image: industrialRobotImg },
+  {
+    id: 'safety-light-curtain',
+    name: 'Safety Light Curtain',
+    image: safetyLightCurtainImg,
+    description: 'High-speed optical safety barrier protecting operators around hazardous machinery and automated cells.',
+  },
+  {
+    id: 'hmi',
+    name: 'HMI',
+    image: hmiImg,
+    description: 'Industrial touch-screen operator panels for real-time machine monitoring, alarms, and process control.',
+  },
+  {
+    id: 'plc',
+    name: 'PLC',
+    image: plcImg,
+    description: 'Reliable programmable logic controllers for fast, deterministic factory and sequential automation.',
+  },
+  {
+    id: 'pid',
+    name: 'PID',
+    image: pidImg,
+    description: 'Precision digital PID controllers engineered for accurate temperature, pressure, and process regulation.',
+  },
+  {
+    id: 'vfd',
+    name: 'VFD',
+    image: vfdImg,
+    description: 'Energy-efficient variable frequency drives delivering smooth motor speed, torque, and soft-start control.',
+  },
+  {
+    id: 'servo-motor-drive',
+    name: 'Servo Motor & Drive',
+    image: servoMotorDriveImg,
+    description: 'High-response servo motors and drives built for accurate positioning and synchronized motion.',
+  },
+  {
+    id: 'encoder',
+    name: 'Encoder',
+    image: encoderImg,
+    description: 'Heavy-duty rotary encoders providing exact speed, angle, and position feedback in harsh environments.',
+  },
+  {
+    id: 'channel-mount-temp-controller',
+    name: 'Channel Mount Temperature Controller',
+    image: tempControllerImg,
+    description: 'Compact multi-channel digital controllers for precise thermal and tension regulation on production lines.',
+  },
+  {
+    id: 'industrial-robot',
+    name: 'Industrial Robot',
+    image: industrialRobotImg,
+    description: 'Six-axis industrial robotic arms engineered for high-speed assembly, welding, and material handling.',
+  },
+  {
+    id: 'lvdt',
+    name: 'LVDT',
+    image: lvdtImg,
+    description: 'High-accuracy linear displacement transducers for repeatable position measurement in industrial automation.',
+  },
+  {
+    id: 'industrial-cameras',
+    name: 'Industrial Cameras',
+    image: industrialCamerasImg,
+    description: 'High-resolution machine vision cameras and optics for automated inspection, guidance, and quality checks.',
+  },
+  {
+    id: 'barcode-scanners',
+    name: 'Barcode Scanners',
+    image: barcodeScannersImg,
+    description: 'Fast industrial 1D/2D barcode readers for reliable traceability and high-speed packaging line scanning.',
+  },
 ]
 
 export const dealershipImages = [

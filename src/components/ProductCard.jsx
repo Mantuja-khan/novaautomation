@@ -11,7 +11,10 @@ export default function ProductCard({ product, onEnquiry }) {
         <img src={product.image} alt={product.name} loading="lazy" />
       </div>
       <div className="product-card__body">
-        <h3>{product.name}</h3>
+        <div>
+          <h3>{product.name}</h3>
+          <p className="product-card__desc">{product.description}</p>
+        </div>
         <div className="product-card__actions">
           <a
             className="product-btn product-btn--whatsapp"

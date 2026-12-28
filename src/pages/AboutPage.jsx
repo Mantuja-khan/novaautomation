@@ -18,7 +18,7 @@ export default function AboutPage({ onNavigate }) {
             modern factories, laboratories, and logistics hubs with effortless automation.
           </p>
           <div className="page-cta__actions">
-            <Button onClick={() => onNavigate('products')}>Explore {company.product} {company.model}</Button>
+            <Button onClick={() => onNavigate('products')}>Our Products</Button>
             <Button variant="light" onClick={() => onNavigate('contact')}>Contact Us</Button>
           </div>
         </div>
