@@ -68,7 +68,9 @@ img { display: block; }
   .reveal { opacity: 1; transform: none; }
 }
 
-.logo { display: inline-block; width: 9.3rem; line-height: 1; }
+.logo { display: inline-flex; align-items: center; gap: 0.65rem; line-height: 1; }
+.logo__mark { width: 2.35rem; height: 2.35rem; object-fit: contain; flex-shrink: 0; }
+.logo__text { display: inline-block; width: 9.3rem; }
 .logo strong { display: block; font-size: 1.95rem; }
 .logo small { display: flex; justify-content: space-between; margin-top: 0.35rem; font: 700 0.46rem var(--brand-font); }
 

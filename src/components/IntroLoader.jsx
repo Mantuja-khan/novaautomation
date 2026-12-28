@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import novaLogo from '../assets/nova-logo.png'
 import './IntroLoader.css'
 
 const NOVA_LETTERS = [
@@ -78,35 +79,38 @@ export default function IntroLoader({ onComplete }) {
   return (
     <div className={`intro-loader is-${phase}`} aria-hidden="true">
       <div className="intro-loader__logo" style={dockStyle}>
-        <div className="intro-loader__nova">
-          {NOVA_LETTERS.map((item, idx) => (
-            <span
-              key={idx}
-              style={{
-                '--tx': item.tx,
-                '--ty': item.ty,
-                '--rot': item.rot,
-                transitionDelay: `${idx * 45}ms`,
-              }}
-            >
-              {item.char}
-            </span>
-          ))}
-        </div>
-        <div className="intro-loader__sub">
-          {AUTOMATION_LETTERS.map((item, idx) => (
-            <span
-              key={idx}
-              style={{
-                '--tx': item.tx,
-                '--ty': item.ty,
-                '--rot': item.rot,
-                transitionDelay: `${140 + idx * 30}ms`,
-              }}
-            >
-              {item.char}
-            </span>
-          ))}
+        <img className="intro-loader__mark" src={novaLogo} alt="" />
+        <div className="intro-loader__words">
+          <div className="intro-loader__nova">
+            {NOVA_LETTERS.map((item, idx) => (
+              <span
+                key={idx}
+                style={{
+                  '--tx': item.tx,
+                  '--ty': item.ty,
+                  '--rot': item.rot,
+                  transitionDelay: `${idx * 45}ms`,
+                }}
+              >
+                {item.char}
+              </span>
+            ))}
+          </div>
+          <div className="intro-loader__sub">
+            {AUTOMATION_LETTERS.map((item, idx) => (
+              <span
+                key={idx}
+                style={{
+                  '--tx': item.tx,
+                  '--ty': item.ty,
+                  '--rot': item.rot,
+                  transitionDelay: `${140 + idx * 30}ms`,
+                }}
+              >
+                {item.char}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </div>
