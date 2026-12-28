@@ -25,6 +25,11 @@
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
+  transition: opacity 0.25s ease;
+}
+
+.is-intro-active .navbar__logo {
+  opacity: 0;
 }
 
 .navbar__nav {
@@ -99,6 +104,14 @@
   transform: translateY(-7px) rotate(-45deg);
 }
 
+.navbar__drawer-head {
+  display: none;
+}
+
+.navbar__backdrop {
+  display: none;
+}
+
 @media (max-width: 999px) {
   .navbar {
     padding: 1.1rem 1.4rem;
@@ -108,31 +121,72 @@
     display: flex;
   }
 
+  .navbar__backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 18, 22, 0.5);
+    z-index: 90;
+    animation: fadeBackdrop 0.25s ease both;
+  }
+
   .navbar__nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 1rem;
-    right: 1rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 17.5rem;
+    max-width: 82vw;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
-    padding: 0.6rem 1.2rem;
+    padding: 1.25rem 1.4rem 2rem;
     background: #fff;
-    border: 1px solid var(--line);
-    border-radius: 0.75rem;
-    box-shadow: 0 16px 36px rgba(20, 23, 27, 0.14);
-    z-index: 55;
+    border-right: 1px solid var(--line);
+    box-shadow: 16px 0 40px rgba(20, 23, 27, 0.18);
+    z-index: 100;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.3s ease;
   }
 
   .navbar__nav.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .navbar__drawer-head {
     display: flex;
-    animation: fadeSlideDown 0.25s ease both;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1.2rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .navbar__close {
+    width: 2.3rem;
+    height: 2.3rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    background: #fbfcfd;
+    color: var(--ink);
+    font-size: 1.05rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .navbar__close:hover {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff;
   }
 
   .navbar__nav a {
-    padding: 0.85rem 0.25rem;
-    font-size: 0.96rem;
+    padding: 0.95rem 0.25rem;
+    font-size: 0.98rem;
     border-bottom: 1px solid #f0f2f5;
   }
 
@@ -142,5 +196,14 @@
 
   .navbar__nav a::after {
     display: none;
+  }
+}
+
+@keyframes fadeBackdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }

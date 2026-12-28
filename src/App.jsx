@@ -7,6 +7,7 @@ import Dealership from './components/Dealership.jsx'
 import Footer from './components/Footer.jsx'
 import Modal from './components/Modal.jsx'
 import FloatingActions from './components/FloatingActions.jsx'
+import IntroLoader from './components/IntroLoader.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import ProductsPage from './pages/ProductsPage.jsx'
 import DealershipPage from './pages/DealershipPage.jsx'
@@ -22,6 +23,7 @@ function getInitialPage() {
 export default function App() {
   const [currentPage, setCurrentPage] = useState(getInitialPage)
   const [popup, setPopup] = useState(null)
+  const [introDone, setIntroDone] = useState(false)
 
   const navigate = (pageId) => {
     const target = VALID_PAGES.has(pageId) ? pageId : 'home'
@@ -61,12 +63,13 @@ export default function App() {
 
   return (
     <>
-      <main className="page">
+      {!introDone && <IntroLoader onComplete={() => setIntroDone(true)} />}
+      <main className={`page ${introDone ? 'is-intro-done' : 'is-intro-active'}`}>
         <Navbar currentPage={currentPage} onNavigate={navigate} overlay={currentPage === 'home'} />
 
         {currentPage === 'home' && (
           <>
-            <Hero onAction={setPopup} />
+            <Hero onNavigate={navigate} />
             <HomeAbout onNavigate={navigate} />
             <HomeProducts onNavigate={navigate} />
             <Dealership />

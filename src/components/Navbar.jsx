@@ -35,7 +35,27 @@ export default function Navbar({ currentPage, onNavigate, overlay = false }) {
         <span />
       </button>
 
+      {menuOpen && (
+        <div
+          className="navbar__backdrop"
+          onClick={() => setMenuOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
       <nav className={`navbar__nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation">
+        <div className="navbar__drawer-head">
+          <Logo />
+          <button
+            type="button"
+            className="navbar__close"
+            aria-label="Close navigation menu"
+            onClick={() => setMenuOpen(false)}
+          >
+            ✕
+          </button>
+        </div>
+
         {navLinks.map((link) => (
           <a
             key={link.id}

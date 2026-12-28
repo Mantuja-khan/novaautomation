@@ -4,7 +4,7 @@ import Button from './Button.jsx'
 import Lines from './Lines.jsx'
 import './Hero.css'
 
-export default function Hero({ onAction }) {
+export default function Hero({ onNavigate }) {
   return (
     <section className="hero" id="top">
       <img className="hero__image" src={heroImage} alt={`${company.product} ${company.model} robotic arm`} />
@@ -15,8 +15,8 @@ export default function Hero({ onAction }) {
         <p className="hero__tagline">{hero.tagline}</p>
         <p className="hero__text"><Lines items={hero.description} /></p>
         <div className="hero__buttons">
-          <Button onClick={() => onAction('Request a Demo')}>Request a Demo</Button>
-          <Button variant="light" onClick={() => onAction('Watch Video')}>Watch Video</Button>
+          <Button onClick={() => onNavigate('products')}>Our Products</Button>
+          <Button variant="light" onClick={() => onNavigate('dealership')}>Authorized Dealership</Button>
         </div>
         <i className="rule" />
         <p className="hero__motto"><Lines items={hero.motto} /></p>

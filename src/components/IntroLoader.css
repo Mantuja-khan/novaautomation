@@ -1,0 +1,63 @@
+.intro-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  transition: background-color 0.55s ease, opacity 0.45s ease;
+  pointer-events: all;
+}
+
+.intro-loader.is-dock {
+  background: rgba(251, 252, 253, 0);
+  pointer-events: none;
+}
+
+.intro-loader__logo {
+  display: inline-flex;
+  flex-direction: column;
+  width: 14.7rem;
+  line-height: 1;
+  transform-origin: center center;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.intro-loader__nova {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--brand-font);
+  font-size: 3.1rem;
+  color: var(--ink);
+  -webkit-text-stroke: 0.045em currentColor;
+}
+
+.intro-loader__sub {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.55rem;
+  font: 700 0.74rem var(--brand-font);
+  color: var(--ink);
+}
+
+.intro-loader__nova span,
+.intro-loader__sub span {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(var(--tx), var(--ty), 0) rotate(var(--rot)) scale(1.25);
+  transition:
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.6s ease;
+}
+
+.intro-loader.is-center .intro-loader__nova span,
+.intro-loader.is-center .intro-loader__sub span,
+.intro-loader.is-dock .intro-loader__nova span,
+.intro-loader.is-dock .intro-loader__sub span {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+}
+
+.intro-loader.is-dock .intro-loader__logo {
+  opacity: 0.96;
+}
