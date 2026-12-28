@@ -4,6 +4,31 @@ import electronics from '../assets/c1.jpg'
 import logistics from '../assets/c2.jpg'
 import lifeSciences from '../assets/c3.jpg'
 
+import safetyLightCurtainImg from '../assets/products/safety-light-curtain.png'
+import hmiImg from '../assets/products/hmi.png'
+import plcImg from '../assets/products/plc.png'
+import pidImg from '../assets/products/pid.png'
+import vfdImg from '../assets/products/vfd.png'
+import servoMotorDriveImg from '../assets/products/servo-motor-drive.png'
+import encoderImg from '../assets/products/encoder.png'
+import tempControllerImg from '../assets/products/temperature-controller.png'
+import industrialRobotImg from '../assets/products/industrial-robot.png'
+
+import deltaLogo from '../assets/dealership/delta.png'
+import baumerLogo from '../assets/dealership/baumer.png'
+import sickLogo from '../assets/dealership/sick.png'
+import leuzeLogo from '../assets/dealership/leuze.png'
+import autonicsLogo from '../assets/dealership/autonics.png'
+import yaskawaLogo from '../assets/dealership/yaskawa.png'
+import siemensLogo from '../assets/dealership/siemens.jpg'
+import pilzLogo from '../assets/dealership/pilz.png'
+import flukeLogo from '../assets/dealership/fluke.png'
+import honeywellLogo from '../assets/dealership/honeywell.png'
+import phoenixLogo from '../assets/dealership/phoenix-contact.png'
+import schneiderLogo from '../assets/dealership/schneider.png'
+import invtLogo from '../assets/dealership/invt.png'
+import gefranLogo from '../assets/dealership/gefran.png'
+
 export const company = {
   name: 'NOVA',
   suffix: 'AUTOMATION',
@@ -26,17 +51,65 @@ export const navLinks = [
   { id: 'about', label: 'About' },
   { id: 'products', label: 'Products' },
   { id: 'solutions', label: 'Solutions' },
+  { id: 'dealership', label: 'Dealership' },
   { id: 'contact', label: 'Contact us' },
 ]
 
 export const hero = {
-  eyebrow: 'INTRODUCING',
+  eyebrow: 'INDUSTRIAL ROBOTICS & AUTOMATION',
   tagline: 'PRECISION MEETS POSSIBILITY.',
-  description: ['A next-generation industrial manipulator', 'for a more capable, more agile world.'],
-  motto: ['SMARTER. STRONGER.', 'MORE HUMAN POTENTIAL.'],
+  description: [
+    'Nova Automation delivers next-generation robotic manipulators,',
+    'adaptive grippers, and turnkey industrial automation solutions',
+    'engineered for higher throughput, safety, and round-the-clock reliability.',
+  ],
+  motto: ['SMARTER FACTORIES.', 'RELIABLE AUTOMATION.'],
   motionTitle: ['360°', 'MOTION'],
-  motionText: ['Six-axis freedom', 'for complex,', 'real-world tasks.'],
+  motionText: ['End-to-end', 'automation for', 'modern industry.'],
 }
+
+export const homeAbout = {
+  eyebrow: 'ABOUT US',
+  title: 'Engineering Smarter Industrial Automation.',
+  paragraphs: [
+    'Nova Automation specializes in high-precision 6-axis robotic arms, smart grippers, and custom factory automation systems designed for modern production lines.',
+    'From concept and simulation to installation and 24/7 after-sales support, our engineering team helps manufacturers boost productivity, reduce downtime, and achieve consistent micron-level quality.',
+  ],
+  highlights: [
+    { value: '10+ Years', label: 'Automation Expertise' },
+    { value: '250+', label: 'Systems Deployed' },
+    { value: '24/7', label: 'Technical Support' },
+  ],
+}
+
+export const homeProducts = [
+  { id: 'safety-light-curtain', name: 'Safety Light Curtain', image: safetyLightCurtainImg },
+  { id: 'hmi', name: 'HMI', image: hmiImg },
+  { id: 'plc', name: 'PLC', image: plcImg },
+  { id: 'pid', name: 'PID', image: pidImg },
+  { id: 'vfd', name: 'VFD', image: vfdImg },
+  { id: 'servo-motor-drive', name: 'Servo Motor & Drive', image: servoMotorDriveImg },
+  { id: 'encoder', name: 'Encoder', image: encoderImg },
+  { id: 'channel-mount-temp-controller', name: 'Channel Mount Temperature Controller', image: tempControllerImg },
+  { id: 'industrial-robot', name: 'Industrial Robot', image: industrialRobotImg },
+]
+
+export const dealershipImages = [
+  { src: deltaLogo, alt: 'Delta' },
+  { src: baumerLogo, alt: 'Baumer' },
+  { src: sickLogo, alt: 'SICK' },
+  { src: leuzeLogo, alt: 'Leuze' },
+  { src: autonicsLogo, alt: 'Autonics' },
+  { src: yaskawaLogo, alt: 'Yaskawa' },
+  { src: siemensLogo, alt: 'Siemens' },
+  { src: pilzLogo, alt: 'Pilz' },
+  { src: flukeLogo, alt: 'Fluke' },
+  { src: honeywellLogo, alt: 'Honeywell' },
+  { src: phoenixLogo, alt: 'Phoenix Contact' },
+  { src: schneiderLogo, alt: 'Schneider Electric' },
+  { src: invtLogo, alt: 'INVT' },
+  { src: gefranLogo, alt: 'Gefran' },
+]
 
 export const stats = [
   { icon: 'gauge', value: '±0.02 mm', label: 'REPEATABILITY' },

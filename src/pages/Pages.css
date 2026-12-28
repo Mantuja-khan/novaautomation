@@ -13,7 +13,6 @@
   background: linear-gradient(115deg, #14171b 0%, #1f242b 58%, #2a2f38 100%);
   color: #fff;
 }
-
 .page-cta__bg {
   position: absolute;
   inset: 0;
@@ -355,4 +354,47 @@
   .form-row {
     grid-template-columns: 1fr;
   }
+
+  .dealership-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 2rem 1.4rem;
+  }
+
+  .dealership-gallery__item {
+    height: 8.5rem;
+    padding: 1rem;
+  }
+}
+
+/* Authorized Dealership Gallery Page (images only, no border curve) */
+.dealership-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 3.5rem 4.7rem;
+}
+
+.dealership-gallery__item {
+  height: 11.5rem;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dealership-gallery__item:hover {
+  border-color: var(--ink);
+  box-shadow: 0 8px 20px rgba(20, 23, 27, 0.08);
+}
+
+.dealership-gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 0;
 }

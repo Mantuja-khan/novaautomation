@@ -31,12 +31,18 @@ export default function AboutPage({ onNavigate }) {
           <h2>Precision Engineering Meets Human Potential.</h2>
           <p>
             At {company.name} {company.suffix}, our mission is to bridge the gap between complex
-            industrial automation and intuitive human collaboration. Every {company.product} {company.model} unit
-            is crafted for continuous operation, micron-level repeatability, and rapid deployment.
+            industrial automation and intuitive human collaboration. Every robotic system we
+            engineer is crafted for continuous operation, micron-level repeatability, and rapid deployment.
           </p>
           <p>
-            From delicate electronics assembly to demanding manufacturing cells, our 6-axis robotic
-            platform adapts seamlessly to your workflow while reducing footprint and energy consumption.
+            With over a decade of hands-on robotics and factory integration experience, we design
+            turnkey cells—from 6-axis manipulators and adaptive grippers to AI vision picking and
+            autonomous mobile robots—tailored to your exact production targets.
+          </p>
+          <p>
+            From delicate electronics assembly and cleanroom life-science labs to heavy-duty
+            manufacturing and logistics hubs, our team supports you from initial layout simulation
+            through installation, operator training, and 24/7 technical maintenance.
           </p>
 
           <div className="about-split__points">

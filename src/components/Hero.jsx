@@ -11,7 +11,7 @@ export default function Hero({ onAction }) {
 
       <div className="hero__content">
         <p className="eyebrow">{hero.eyebrow}</p>
-        <h1 className="brand-font">{company.product} <em>{company.model}</em></h1>
+        <h1 className="brand-font">{company.name} <em>{company.suffix}</em></h1>
         <p className="hero__tagline">{hero.tagline}</p>
         <p className="hero__text"><Lines items={hero.description} /></p>
         <div className="hero__buttons">

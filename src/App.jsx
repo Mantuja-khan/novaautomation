@@ -1,18 +1,19 @@
 import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
-import Features from './components/Features.jsx'
-import Industries from './components/Industries.jsx'
-import Banners from './components/Banners.jsx'
+import HomeAbout from './components/HomeAbout.jsx'
+import HomeProducts from './components/HomeProducts.jsx'
+import Dealership from './components/Dealership.jsx'
 import Footer from './components/Footer.jsx'
 import Modal from './components/Modal.jsx'
 import FloatingActions from './components/FloatingActions.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import ProductsPage from './pages/ProductsPage.jsx'
 import SolutionsPage from './pages/SolutionsPage.jsx'
+import DealershipPage from './pages/DealershipPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 
-const VALID_PAGES = new Set(['home', 'about', 'products', 'solutions', 'contact'])
+const VALID_PAGES = new Set(['home', 'about', 'products', 'solutions', 'dealership', 'contact'])
 
 function getInitialPage() {
   const hash = window.location.hash.replace('#', '').toLowerCase()
@@ -37,7 +38,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    const targets = document.querySelectorAll('.stats, .features, .industries, .intel, .cta, .footer')
+    const targets = document.querySelectorAll('.home-about, .home-products, .dealership, .features, .industries, .intel, .cta, .footer')
     targets.forEach((el) => {
       el.classList.remove('is-visible')
       el.classList.add('reveal')
@@ -67,15 +68,16 @@ export default function App() {
         {currentPage === 'home' && (
           <>
             <Hero onAction={setPopup} />
-            <Features />
-            <Industries onAction={setPopup} />
-            <Banners onAction={setPopup} />
+            <HomeAbout onNavigate={navigate} />
+            <HomeProducts onNavigate={navigate} />
+            <Dealership />
           </>
         )}
 
         {currentPage === 'about' && <AboutPage onNavigate={navigate} />}
         {currentPage === 'products' && <ProductsPage onNavigate={navigate} />}
         {currentPage === 'solutions' && <SolutionsPage onNavigate={navigate} />}
+        {currentPage === 'dealership' && <DealershipPage />}
         {currentPage === 'contact' && <ContactPage />}
 
         <Footer onNavigate={navigate} />
