@@ -1,13 +1,11 @@
-import heroImage from '../assets/hero.jpg'
 import jointImage from '../assets/intel.jpg'
 import { company, homeProducts } from '../data/content.js'
 import Button from '../components/Button.jsx'
 import ProductCard from '../components/ProductCard.jsx'
-import Features from '../components/Features.jsx'
 import '../components/HomeProducts.css'
 import './Pages.css'
 
-export default function ProductsPage({ onNavigate }) {
+export default function ProductsPage({ onNavigate, onSelectProduct, onEnquiry }) {
   return (
     <div className="inner-page">
       <section className="page-cta">
@@ -17,7 +15,8 @@ export default function ProductsPage({ onNavigate }) {
           <h1>Our Products</h1>
           <p>
             Explore our complete range of industrial automation products including Safety Light
-            Curtains, HMI, PLC, PID, VFD, Servo Motors &amp; Drives, Encoders, Temperature Controllers, and Industrial Robots.
+            Curtains, HMI, PLC, PID, VFD, Servo Motors &amp; Drives, Encoders, Temperature Controllers,
+            Industrial Robots, LVDTs, Industrial Cameras, and Barcode Scanners.
           </p>
           <div className="page-cta__actions">
             <Button onClick={() => onNavigate('contact')}>Get Pricing &amp; Specs</Button>
@@ -39,28 +38,12 @@ export default function ProductsPage({ onNavigate }) {
             <ProductCard
               key={product.id}
               product={product}
-              onEnquiry={() => onNavigate('contact')}
+              onSelect={() => onSelectProduct(product.id)}
+              onEnquiry={() => onEnquiry(product)}
             />
           ))}
         </div>
       </section>
-
-      <section className="product-showcase">
-        <div className="product-showcase__image">
-          <img src={heroImage} alt={`${company.product} ${company.model}`} />
-        </div>
-        <div className="product-showcase__info">
-          <p className="eyebrow">FLAGSHIP SYSTEM</p>
-          <h2>Built for Demanding Workcells</h2>
-          <p>
-            Our flagship {company.product} {company.model} delivers 1,400 mm reach and up to 10 kg
-            payload in a compact footprint, combining adaptive gripping with AI-assisted motion control.
-          </p>
-          <Button onClick={() => onNavigate('contact')}>Contact Our Team</Button>
-        </div>
-      </section>
-
-      <Features />
     </div>
   )
 }

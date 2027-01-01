@@ -3,7 +3,7 @@ import Button from './Button.jsx'
 import ProductCard from './ProductCard.jsx'
 import './HomeProducts.css'
 
-export default function HomeProducts({ onNavigate }) {
+export default function HomeProducts({ onNavigate, onSelectProduct, onEnquiry }) {
   return (
     <section className="home-products" id="home-products">
       <div className="home-products__head">
@@ -19,7 +19,8 @@ export default function HomeProducts({ onNavigate }) {
           <ProductCard
             key={product.id}
             product={product}
-            onEnquiry={() => onNavigate('contact')}
+            onSelect={() => onSelectProduct(product.id)}
+            onEnquiry={() => onEnquiry(product)}
           />
         ))}
       </div>

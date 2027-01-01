@@ -398,3 +398,202 @@
   object-fit: contain;
   border-radius: 0;
 }
+
+/* Product Detail Page & Brand Chips */
+.detail-breadcrumb {
+  padding: 2rem 4.7rem 0 6rem;
+}
+
+.detail-back {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.detail-back:hover {
+  color: var(--orange);
+}
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 3rem;
+  align-items: start;
+  padding: 2rem 4.7rem 3.5rem 6rem;
+}
+
+.product-detail__media {
+  padding: 2.2rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 24rem;
+}
+
+.product-detail__media img {
+  width: 100%;
+  max-height: 24rem;
+  object-fit: contain;
+}
+
+.product-detail__info h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  margin: 0.5rem 0 1rem;
+}
+
+.product-detail__lead {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-bottom: 1.6rem;
+}
+
+.product-detail__brands,
+.product-detail__highlights {
+  margin-bottom: 1.6rem;
+}
+
+.product-detail__brands strong,
+.product-detail__highlights strong {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+  margin-bottom: 0.7rem;
+}
+
+.brand-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.brand-chip {
+  padding: 0.42rem 0.85rem;
+  border: 1px solid #d9dce0;
+  background: #f8f9fb;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-chip--logo {
+  width: 9.2rem;
+  height: 4.4rem;
+  padding: 0.4rem 0.65rem;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.brand-chip--logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-detail__highlights ul {
+  padding-left: 1.15rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.75;
+}
+
+.product-detail__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  max-width: 26rem;
+  margin-top: 1.8rem;
+}
+
+.detail-action-btn {
+  height: 2.8rem;
+  font-size: 0.88rem;
+}
+
+.detail-related {
+  border-top: 1px solid var(--line);
+}
+
+/* Additional Stock (SMPS & Relays) */
+.extra-stock {
+  margin-top: 3.2rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.extra-stock__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+}
+
+.extra-stock__card {
+  padding: 1.6rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.extra-stock__card h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.extra-stock__card p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.extra-stock__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+@media (max-width: 999px) {
+  .detail-breadcrumb {
+    padding: 1.4rem 1.4rem 0;
+  }
+
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+    padding: 1.2rem 1.4rem 2.6rem;
+  }
+
+  .product-detail__media {
+    min-height: 16rem;
+    padding: 1.4rem;
+  }
+
+  .product-detail__info h1 {
+    font-size: 1.65rem;
+  }
+
+  .product-detail__actions {
+    max-width: 100%;
+  }
+
+  .extra-stock__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-chip--logo {
+    width: 7.8rem;
+    height: 3.8rem;
+    padding: 0.35rem 0.5rem;
+  }
+}

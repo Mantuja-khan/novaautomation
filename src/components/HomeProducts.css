@@ -85,6 +85,27 @@
   overflow: hidden;
 }
 
+.product-card__clickable {
+  cursor: pointer;
+}
+
+.product-card__clickable:hover {
+  color: var(--orange);
+}
+
+.product-card__details-link {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--orange);
+  transition: transform 0.2s ease;
+}
+
+.product-card__details-link:hover {
+  transform: translateX(3px);
+}
+
 .product-card__actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
