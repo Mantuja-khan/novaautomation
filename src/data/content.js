@@ -16,6 +16,7 @@ import industrialRobotImg from '../assets/products/industrial-robot.png'
 import lvdtImg from '../assets/products/lvdt.png'
 import industrialCamerasImg from '../assets/products/industrial-cameras.png'
 import barcodeScannersImg from '../assets/products/barcode-scanners.png'
+import panelMountSmpsImg from '../assets/products/panel-mount-smps.png'
 
 import deltaLogo from '../assets/dealership/delta.png'
 import baumerLogo from '../assets/dealership/baumer.png'
@@ -263,6 +264,16 @@ export const homeProducts = [
     details: 'Rugged image-based 1D/2D barcode and DataMatrix readers engineered to decode damaged, low-contrast, or DPM codes on high-speed conveyor and packaging lines.',
     brands: ['SICK', 'Cognex', 'Datalogic', 'Keyence', 'Honeywell'],
     highlights: ['Reads 1D, 2D QR, and DataMatrix / DPM codes', 'Integrated LED illumination and autofocus optics', 'Ethernet/IP, Profinet & RS-232 connectivity'],
+  },
+  {
+    id: 'panel-mount-smps',
+    name: 'Panel Mount SMPS',
+    fullName: 'Panel Mount SMPS (Switched Mode Power Supply)',
+    image: panelMountSmpsImg,
+    description: 'Industrial panel-mount switched mode power supply delivering stable 12V/24V DC output with overload protection.',
+    details: 'High-efficiency Panel Mount Switched Mode Power Supplies (SMPS) engineered for industrial control panels, PLCs, HMIs, and automation cabinets with universal AC input and built-in short-circuit, over-voltage, and thermal protection.',
+    brands: ['Delta', 'Mean Well', 'Siemens', 'Phoenix Contact', 'Omron'],
+    highlights: ['Universal AC input (100–240V AC, 50/60Hz)', 'Regulated 12V / 24V DC output with fine voltage adjustment', 'Over-voltage, overload & short-circuit protection'],
   },
 ]
 
